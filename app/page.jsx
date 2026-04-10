@@ -369,7 +369,7 @@ ${answersText}
 `;
 
     try {
-      await fetch("https://formsubmit.co/ajax/hallonsaftt@gmail.com", {
+      await fetch("https://formsubmit.co/ajax/friendsfitvr@gmail.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
