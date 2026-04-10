@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Fitness Quiz",
+  title: "Friends fit",
   description: "Pronađi svoj idealan program treniranja",
 };
 
